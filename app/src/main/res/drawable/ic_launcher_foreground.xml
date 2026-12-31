@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Open Codex pages -->
+    <path
+        android:fillColor="#F7F4EC"
+        android:pathData="M24,36 C34,32 45,33 53,40 L53,74 C45,68 34,67 24,71 Z" />
+    <path
+        android:fillColor="#EDE6D6"
+        android:pathData="M84,36 C74,32 63,33 55,40 L55,74 C63,68 74,67 84,71 Z" />
+    <!-- Spine accent -->
+    <path
+        android:fillColor="#D98A2B"
+        android:pathData="M52,38 h4 v38 h-4 z" />
+    <!-- Geometric compass / star emblem -->
+    <path
+        android:fillColor="#D98A2B"
+        android:pathData="M54,22 L57.5,31 L66,34 L57.5,37 L54,46 L50.5,37 L42,34 L50.5,31 Z" />
+    <!-- Page ink lines -->
+    <path
+        android:strokeColor="#2B4C7E"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M30,47 L46,49 M30,54 L46,56 M30,61 L42,62" />
+    <path
+        android:strokeColor="#1B7A5C"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M62,49 L78,47 M62,56 L78,54 M66,62 L78,61" />
+</vector>
